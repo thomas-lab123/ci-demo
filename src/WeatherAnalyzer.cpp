@@ -9,7 +9,8 @@ WeatherData WeatherAnalyzer::getWeatherData(double latitude, double longitude) {
     return m_weatherData;
 }
 
-WeatherInfo WeatherAnalyzer::getWeatherInfo() const {
+WeatherInfo WeatherAnalyzer::getWeatherInfo() const 
+{
     return WeatherInfo{
         m_weatherData,                // current weather data
         isGoodForOutdoorActivities(), // check if weather is good for outdoor activities
